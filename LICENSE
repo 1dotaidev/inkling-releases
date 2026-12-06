@@ -1,0 +1,15 @@
+Inkling for Mac, binary distribution notice
+
+Copyright 2026 1dot.ai. All rights reserved.
+
+The contents of this repository (application binaries, disk images, the update
+feed and related files) are not open source. No licence is granted to copy,
+modify, redistribute, reverse engineer or create derivative works from them,
+except as allowed by law.
+
+Inkling for Mac is licensed, not sold, under the Terms of Use shown inside the
+application. Using the app requires accepting those terms, and a licence key is
+required to unlock export and install.
+
+The app uses the open-source Sparkle framework, which is covered by its own
+licence.

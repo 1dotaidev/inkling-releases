@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Inkling for Mac</title>
+    <link>https://github.com/1dotaidev/inkling-releases</link>
+    <description>Update feed for Inkling for Mac.</description>
+    <language>en</language>
+    <!--
+      Items are added by Sparkle's generate_appcast at release time. Format of one item:
+
+      <item>
+        <title>Version 1.0.0</title>
+        <pubDate>Mon, 01 Jan 2027 12:00:00 +0000</pubDate>
+        <sparkle:version>1</sparkle:version>
+        <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+        <description><![CDATA[<ul><li>Release notes in HTML.</li></ul>]]></description>
+        <enclosure
+          url="https://github.com/1dotaidev/inkling-releases/releases/download/v1.0.0/Inkling-1.0.0.dmg"
+          length="12345678"
+          type="application/octet-stream"
+          sparkle:edSignature="BASE64_EDDSA_SIGNATURE"/>
+        Optional tags inside <item>:
+        <sparkle:criticalUpdate/>
+        <sparkle:minimumAutoupdateVersion>1</sparkle:minimumAutoupdateVersion>
+      </item>
+
+      sparkle:version is the integer build number (CFBundleVersion), which Sparkle compares.
+    -->
+  </channel>
+</rss>

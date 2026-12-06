@@ -1,0 +1,23 @@
+name: Validate appcast
+
+on:
+  push:
+    paths:
+      - appcast.xml
+      - minimum-version.json
+      - .github/workflows/validate-appcast.yml
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install xmllint
+        run: sudo apt-get update && sudo apt-get install -y libxml2-utils
+      - name: Validate appcast.xml
+        run: xmllint --noout appcast.xml
+      - name: Validate minimum-version.json
+        run: python3 -m json.tool minimum-version.json > /dev/null
