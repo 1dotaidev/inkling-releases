@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
-  <channel>
-    <title>Inkling for Mac</title>
-    <link>https://github.com/1dotaidev/inkling-releases</link>
-    <description>Update feed for Inkling for Mac.</description>
-    <language>en</language>
-    <!--
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+    <channel>
+        <title>Inkling for Mac</title>
+        <link>https://github.com/1dotaidev/inkling-releases</link>
+        <description>Update feed for Inkling for Mac.</description>
+        <language>en</language>
+        <!--
       Items are added by Sparkle's generate_appcast at release time. Format of one item:
 
       <item>
@@ -27,5 +27,33 @@
 
       sparkle:version is the integer build number (CFBundleVersion), which Sparkle compares.
     -->
-  </channel>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Mon, 07 Dec 2026 19:00:36 +0530</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Inkling for Mac 0.1.0 (build 1)
+
+Initial public release of Inkling for Mac — turn a single handwritten template sheet into an installable font completely on your Mac.
+
+## System requirements
+- macOS 14.0 (Sonoma) or later
+- Apple silicon (arm64)
+
+## Features at a glance
+- **Template & import**: Print the 81-box template PDF (`⇧⌘T`), or import a filled scan/photo (PNG, JPEG, HEIC, TIFF, or PDF) via drag-and-drop or File Picker (`⌘O`) with on-device Rust segmentation.
+- **Glyph grid & editor**: Browse all 81 template boxes (All, Needs Review, Missing) plus 29 auto-composed Latin accents; refine letters with Move, Resize, Erase, Redraw, sidebearing/width handles, baseline nudge, and 50-step Undo/Redo.
+- **Natural handwriting variation**: Up to 3 variants per letter (`V1`–`V3`) cycled via OpenType `calt`, static Light–Bold weight baking, 43 optical auto-kern pairs, and global spacing controls.
+- **Live Playground & export**: Test phrases at 18–96 pt on Cream or Dark paper, copy or export a 2× Specimen PNG, install in one click to `~/Library/Fonts`, or export TTF, OTF, and WOFF2 files.
+- **On-device storage & guide**: Projects save locally on your Mac, alongside a 7-step illustrated in-app Mac Guide.
+
+## Licensing & updates
+- **Free demo & one-time license**: Explore the bundled sample fonts, live playground, blank template PDF, and sample handwriting page for free. A one-time license ($4.99 launch offer, $9.99 regular; no subscription) unlocks importing your own handwriting, saving edits/fonts, and installing or exporting fonts.
+- **Automatic updates**: Updates are automatic through Sparkle (manage preferences in **Settings › Updates**).
+]]></description>
+            <enclosure url="https://github.com/1dotaidev/inkling-releases/releases/download/v0.1.0/Inkling-0.1.0.dmg" length="16889328" type="application/octet-stream" sparkle:edSignature="/sP/1EAwu1KKy3UTlMkdSguqKVp0IP2ltzGY0rsrJEwtmvgaZDPDpOC6RoSVetLie8NFt2wkzsk/kpo94GcdAA=="/>
+        </item>
+    </channel>
 </rss>
