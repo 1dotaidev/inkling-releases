@@ -40,4 +40,4 @@ The output should match the checksum in the release notes.
 
 ## Support
 
-Questions or problems? Open an [issue](https://github.com/1dotaidev/inkling-releases/issues), or email **[PLACEHOLDER] support@inkling.app** (placeholder address, to be replaced with the real support contact).
+Questions or problems? Open an [issue](https://github.com/1dotaidev/inkling-releases/issues), or email [support@1dot.ai](mailto:support@1dot.ai).
