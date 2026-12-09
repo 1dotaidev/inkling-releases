@@ -28,6 +28,26 @@
       sparkle:version is the integer build number (CFBundleVersion), which Sparkle compares.
     -->
         <item>
+            <title>0.1.1</title>
+            <pubDate>Wed, 09 Dec 2026 10:48:51 +0530</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Inkling for Mac 0.1.1 (build 2)
+
+Fixes a Keychain password prompt that could appear when opening Inkling after installing from the DMG.
+
+## Who should update
+Everyone on **0.1.0**. This release is marked critical and sets the minimum required build to **2**, so the updater will push you off the prompting build.
+
+## Notes
+- Licence and device credentials are stored so Developer ID installs no longer ask for your login keychain password on launch.
+- If you still see an old Keychain dialog once after updating, click **Deny**/cancel it — 0.1.1 recreates the item without prompting. You may need to re-enter your licence key if activation was cleared.
+]]></description>
+            <enclosure url="https://github.com/1dotaidev/inkling-releases/releases/download/v0.1.1/Inkling-0.1.1.dmg" length="16294037" type="application/octet-stream" sparkle:edSignature="ftpYYrKwGYSPoktIdwELFFWVWjXRwyxJ+aLtd2gV//4jyiH1+M/9A4fC/84EyTrtoQe+r/l5M77fXpYHlQs7BA=="/>
+        </item>
+        <item>
             <title>0.1.0</title>
             <pubDate>Mon, 07 Dec 2026 19:00:36 +0530</pubDate>
             <sparkle:version>1</sparkle:version>
