@@ -32,6 +32,7 @@
             <pubDate>Wed, 09 Dec 2026 10:48:51 +0530</pubDate>
             <sparkle:version>2</sparkle:version>
             <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+            <sparkle:criticalUpdate/>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description sparkle:format="markdown"><![CDATA[# Inkling for Mac 0.1.1 (build 2)
