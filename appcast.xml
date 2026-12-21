@@ -28,6 +28,28 @@
       sparkle:version is the integer build number (CFBundleVersion), which Sparkle compares.
     -->
         <item>
+            <title>0.1.2</title>
+            <pubDate>Mon, 21 Dec 2026 16:40:36 +0530</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Inkling for Mac 0.1.2 (build 3)
+
+Create your handwriting font directly on your Mac with the new trackpad drawing studio, plus clearer template scanning steps and an illustrated Apple Notes guide.
+
+## What's new
+- **Draw with trackpad (no printer needed):** Choose **Draw with trackpad** on **Create Font** to draw letters one at a time on a big lined canvas. Defaults to **Trackpad as tablet** (maps MacBook trackpads and Magic Trackpad onto the canvas with Force Touch stroke variation; press `Esc` to release the pointer) alongside **Click and drag** for any mouse or trackpad. Includes automatic session saving & resume, up to 3 variations (`V1`–`V3`) per letter, and **Draw Missing Letters** to fill in skipped glyphs anytime.
+- **Clearer Scan-a-template flow:** Print the 81-box template directly from Step 1 (**Print…**) or save the PDF, with expandable how-to tips on each step.
+- **Apple Notes walkthrough:** Step-by-step illustrated guide showing how to pick your installed handwriting font in Apple Notes, Pages, TextEdit, and Mail (`⌘T`), available in **Create Font**, **Preview & Install**, and the **Mac Guide** (`⌘/`).
+- **Notebook polish:** Whole-sheet page turns, balanced page gutters, and tactile hover highlights across buttons and navigation.
+
+## System requirements
+- macOS 14.0 (Sonoma) or later
+- Apple silicon (`arm64`)]]></description>
+            <enclosure url="https://github.com/1dotaidev/inkling-releases/releases/download/v0.1.2/Inkling-0.1.2.dmg" length="16874016" type="application/octet-stream" sparkle:edSignature="qCgR2w45Mn8ucQA8eii623ogDAMfn3J0CgdTSDtmexQS5Nla+Ai1X/G8wGOFWON2ea0NTWLIwUshD9xxdGeCAw=="/>
+        </item>
+        <item>
             <title>0.1.1</title>
             <pubDate>Wed, 09 Dec 2026 10:48:51 +0530</pubDate>
             <sparkle:version>2</sparkle:version>
