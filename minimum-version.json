@@ -1,5 +1,5 @@
 {
-  "minimumBuild": 4,
-  "minimumVersion": "1.0.1",
-  "message": "Inkling 1.0.1 is a required update. Please update to keep using Inkling."
+  "minimumBuild": 5,
+  "minimumVersion": "1.0.2",
+  "message": "Inkling 1.0.2 is a required update. Please update to keep using Inkling."
 }
