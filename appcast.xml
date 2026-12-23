@@ -32,6 +32,7 @@
             <pubDate>Wed, 23 Dec 2026 21:23:00 +0530</pubDate>
             <sparkle:version>6</sparkle:version>
             <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+            <sparkle:criticalUpdate/>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description sparkle:format="markdown"><![CDATA[## What's new in Inkling 1.0.3
