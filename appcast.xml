@@ -28,6 +28,24 @@
       sparkle:version is the integer build number (CFBundleVersion), which Sparkle compares.
     -->
         <item>
+            <title>1.0.3</title>
+            <pubDate>Wed, 23 Dec 2026 21:23:00 +0530</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## What's new in Inkling 1.0.3
+
+- **Draw with your trackpad or mouse — now the default.** Creating a font starts with drawing each letter right on your Mac, so you don't need a printer. Scanning a printed template is still one click away.
+- **Much better scan recognition.** Photos taken at an angle are straightened using all four corner marks, paper creases and shadows no longer confuse the scanner, black-and-white printouts work, and the tails of letters like g, j, p, q and y and accent marks are no longer clipped.
+- **Lighter and smoother.** Inkling uses about half the memory it did before, and the letter editor and Playground feel faster.
+- This is a required update: older versions will ask you to update before continuing.
+
+Requires macOS 14 (Sonoma) or later on a Mac with Apple silicon.
+]]></description>
+            <enclosure url="https://github.com/1dotaidev/inkling-releases/releases/download/v1.0.3/Inkling-1.0.3.dmg" length="17001056" type="application/octet-stream" sparkle:edSignature="0vNkh9R7qBXt6dN/Z0Kv4Hsd4ykKbPYoUQV4an2xpKgmuHIedVYwzmNY4dFECn31vuJwqmQdqkLmaBZMGyehDQ=="/>
+        </item>
+        <item>
             <title>1.0.2</title>
             <pubDate>Tue, 22 Dec 2026 12:46:50 +0530</pubDate>
             <sparkle:version>5</sparkle:version>
@@ -61,32 +79,6 @@
 Requires macOS 14 (Sonoma) or later on a Mac with Apple silicon.
 ]]></description>
             <enclosure url="https://github.com/1dotaidev/inkling-releases/releases/download/v1.0.1/Inkling-1.0.1.dmg" length="16925373" type="application/octet-stream" sparkle:edSignature="u34IvnX3CDbr77u+Zs9zsO858MSikAocoVu+upkUdyan1+BEjTKJgaHdhM+P9jYB4aVxeTC5Y8GIICxFCmARAw=="/>
-        </item>
-        <item>
-            <title>0.1.2</title>
-            <pubDate>Mon, 21 Dec 2026 16:40:36 +0530</pubDate>
-            <sparkle:version>3</sparkle:version>
-            <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Inkling for Mac 0.1.2
-
-A friendlier, guided way to make your handwriting font.
-
-### New
-- **Home wizard** — a step-by-step guide, first in the sidebar, that takes you from a blank page to an installed font.
-- **Trackpad Studio** — draw each letter with your trackpad or mouse, no printer needed.
-- **Clearer Print → Write → Scan walkthrough** for the template sheet.
-- **Apple Notes visual guide** right after you install your font, so you can start typing in it straight away.
-- **Supported Apps directory** showing where your font works.
-
-### Improved
-- Hover states on buttons and sidebar items.
-- Page margin and Mac Guide layout fixes.
-
-Requires macOS 14 Sonoma or later on Apple silicon.
-]]></description>
-            <enclosure url="https://github.com/1dotaidev/inkling-releases/releases/download/v0.1.2/Inkling-0.1.2.dmg" length="16925409" type="application/octet-stream" sparkle:edSignature="YH7PhQ8OuzqWLz+6u6Fqjs3T5VFr++VzwF5qzWPv24XAAS859onnlNZWUMkQ3dDSXtbAG8mMlf97Z+dXqmEWCw=="/>
         </item>
     </channel>
 </rss>
