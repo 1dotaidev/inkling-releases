@@ -28,6 +28,25 @@
       sparkle:version is the integer build number (CFBundleVersion), which Sparkle compares.
     -->
         <item>
+            <title>1.0.4</title>
+            <pubDate>Thu, 24 Dec 2026 09:22:54 +0530</pubDate>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## What's new in Inkling 1.0.4
+
+- **Editing one letter no longer disturbs the rest of your font.** Changing a letter's width, position, or strokes now updates only that letter (and its accented forms), and the preview shows your edit right away.
+- **Narrower widths stick.** Making a letter tighter in the editor is now kept in the finished font instead of being quietly widened again.
+- **Repeated letters match your edits.** The alternate versions used for double letters like "ll" and "oo" now follow your changes to the main letter.
+- **Fonts always show the right version.** Inkling no longer mixes up fonts with the same name, including deleted fonts or a copy installed in Font Book.
+- This is a required update: older versions will ask you to update before continuing.
+
+Requires macOS 14 (Sonoma) or later on a Mac with Apple silicon.
+]]></description>
+            <enclosure url="https://github.com/1dotaidev/inkling-releases/releases/download/v1.0.4/Inkling-1.0.4.dmg" length="17011784" type="application/octet-stream" sparkle:edSignature="XJ3i+ZYNH4GzFmxzC+RIpgE1l+fSsS2h+jMUhSOch1zrbkk3BKEhcXbR9dBW3tzyizCT8j4rbdnx5qI1cgCSAw=="/>
+        </item>
+        <item>
             <title>1.0.3</title>
             <pubDate>Wed, 23 Dec 2026 21:23:00 +0530</pubDate>
             <sparkle:version>6</sparkle:version>
@@ -62,24 +81,6 @@ Requires macOS 14 (Sonoma) or later on a Mac with Apple silicon.
 - **Steadier controls while drawing.** The Fine / Medium / Bold and input mode controls stay lined up and no longer flicker or shift while you draw.
 ]]></description>
             <enclosure url="https://github.com/1dotaidev/inkling-releases/releases/download/v1.0.2/Inkling-1.0.2.dmg" length="16935414" type="application/octet-stream" sparkle:edSignature="N5/MTiiayguB+Z7kyimKmO/HYMqkNOpnbG2ZS4rOBX7pZUmGWEMZOueVvzp3TDzuVvxsDrdxIQtS6T6lNTPHDg=="/>
-        </item>
-        <item>
-            <title>1.0.1</title>
-            <pubDate>Tue, 22 Dec 2026 11:43:26 +0530</pubDate>
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
-            <sparkle:criticalUpdate/>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Inkling for Mac 1.0.1
-
-- **Try it first in Apple Notes:** the three-step Apple Notes walkthrough now appears right after you install, in Preview & Export, Create Font, the Home wizard and a new step in the How-to Guide.
-- Home wizard "Use it in your apps" step shows the Notes walkthrough first, then the supported-apps list.
-- This is a required update: older versions will ask you to update before continuing.
-
-Requires macOS 14 (Sonoma) or later on a Mac with Apple silicon.
-]]></description>
-            <enclosure url="https://github.com/1dotaidev/inkling-releases/releases/download/v1.0.1/Inkling-1.0.1.dmg" length="16925373" type="application/octet-stream" sparkle:edSignature="u34IvnX3CDbr77u+Zs9zsO858MSikAocoVu+upkUdyan1+BEjTKJgaHdhM+P9jYB4aVxeTC5Y8GIICxFCmARAw=="/>
         </item>
     </channel>
 </rss>
